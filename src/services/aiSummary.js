@@ -4,7 +4,7 @@
 // ============================================================
 
 export function generateAISummary(text, predictionResult) {
-    const { credibility, confidence, risk, insights } = predictionResult;
+    const { credibility, confidence, insights } = predictionResult;
     const isReal = credibility === "Likely Real";
 
     // Build feature lookup map from insights array
